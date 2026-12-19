@@ -1,0 +1,16 @@
+D:\Caso4\bin\Debug\net11.0\Caso4.exe
+D:\Caso4\bin\Debug\net11.0\Caso4.deps.json
+D:\Caso4\bin\Debug\net11.0\Caso4.runtimeconfig.json
+D:\Caso4\bin\Debug\net11.0\Caso4.runtimeconfig.dev.json
+D:\Caso4\bin\Debug\net11.0\Caso4.dll
+D:\Caso4\bin\Debug\net11.0\Caso4.pdb
+D:\Caso4\obj\Debug\net11.0\Caso4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Caso4\obj\Debug\net11.0\Caso4.AssemblyInfoInputs.cache
+D:\Caso4\obj\Debug\net11.0\Caso4.AssemblyInfo.cs
+D:\Caso4\obj\Debug\net11.0\Caso4.csproj.CoreCompileInputs.cache
+D:\Caso4\obj\Debug\net11.0\Caso4.dll
+D:\Caso4\obj\Debug\net11.0\refint\Caso4.dll
+D:\Caso4\obj\Debug\net11.0\Caso4.pdb
+D:\Caso4\obj\Debug\net11.0\Caso4.genruntimeconfig.cache
+D:\Caso4\obj\Debug\net11.0\ref\Caso4.dll
+D:\Caso4\obj\Debug\net11.0\Caso4.csproj.Up2Date
